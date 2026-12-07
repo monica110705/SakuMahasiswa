@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">SakuMahasiswa</string>
+
+    <!-- Navigasi BottomNavigationView -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_statistik">Statistik</string>
+    <string name="nav_brankas">Brankas</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Header & Kartu Utama -->
+    <string name="btn_keluar">Keluar</string>
+    <string name="label_saldo_dompet">💳 Saldo Dompet SakuMahasiswa</string>
+    <string name="btn_top_up">➕ Top Up</string>
+    <string name="btn_tf_qris">💸 Transfer</string>
+    <string name="btn_brankas">🔒 Brankas</string>
+    <string name="label_pemasukan">⬇ Pemasukan</string>
+    <string name="label_pengeluaran">⬆ Pengeluaran</string>
+
+    <!-- Menu Cepat -->
+    <string name="menu_catat">Catat</string>
+    <string name="menu_target">Target</string>
+    <string name="menu_statistik">Statistik</string>
+    <string name="menu_scan_qris">Scan QRIS</string>
+
+    <!-- Anggaran & Riwayat -->
+    <string name="judul_batas_anggaran">Batas Anggaran Bulanan</string>
+    <string name="btn_atur_batas">Atur Batas</string>
+    <string name="judul_riwayat_transaksi">Riwayat Transaksi</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_masuk">Masuk</string>
+    <string name="filter_keluar">Keluar</string>
+    <string name="hint_cari_transaksi">Cari transaksi atau kategori…</string>
+    <string name="label_kategori">Kategori:</string>
+    <string name="pesan_riwayat_kosong">Tidak ada transaksi yang sesuai dengan pencarian atau kategori ini.</string>
+</resources>

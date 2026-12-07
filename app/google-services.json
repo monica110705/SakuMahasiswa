@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211033759979",
+    "project_id": "sakumahasiswa-c227c",
+    "storage_bucket": "sakumahasiswa-c227c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211033759979:android:d95a70092881f9838e9eae",
+        "android_client_info": {
+          "package_name": "com.example.sakumahasiswa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxtqNsMwQoUciJUd75t1qij49WDiEaT7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
